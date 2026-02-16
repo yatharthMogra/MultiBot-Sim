@@ -1,0 +1,29 @@
+random_seed: 42
+simulation:
+  duration: 240.0
+  starvation_threshold: 20.0
+  policy: fifo
+robots: 8
+resources:
+  - id: A
+    capacity: 1
+    failure_rate: 0.002
+    mean_repair_time: 10.0
+  - id: B
+    capacity: 1
+    failure_rate: 0.0015
+    mean_repair_time: 8.0
+  - id: C
+    capacity: 1
+    failure_rate: 0.001
+    mean_repair_time: 7.0
+task_generation:
+  batch_count: 3
+  tasks_per_batch: 30
+  interarrival_mean: 1.8
+  duration_mean: 3.0
+  duration_sigma: 0.3
+  batch_priorities:
+    - 3
+    - 2
+    - 1
