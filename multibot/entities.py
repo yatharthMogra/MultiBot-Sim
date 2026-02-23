@@ -24,7 +24,7 @@ class TaskStatus(str, Enum):
     COMPLETE = "COMPLETE"
 
 
-@dataclass(slots=True)
+@dataclass
 class Task:
     id: str
     required_resource: str
@@ -50,14 +50,14 @@ class Task:
         return duration
 
 
-@dataclass(slots=True)
+@dataclass
 class Robot:
     id: str
     status: RobotStatus = RobotStatus.IDLE
     current_task: str | None = None
 
 
-@dataclass(slots=True)
+@dataclass
 class Resource:
     id: str
     capacity: int = 1

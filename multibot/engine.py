@@ -20,7 +20,7 @@ class EventType(str, Enum):
     RESOURCE_RECOVERY = "RESOURCE_RECOVERY"
 
 
-@dataclass(order=True, slots=True)
+@dataclass(order=True)
 class Event:
     time: float
     sequence: int

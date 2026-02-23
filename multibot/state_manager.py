@@ -9,7 +9,7 @@ from typing import Any
 from multibot.entities import Resource, ResourceState, Robot, RobotStatus, Task, TaskStatus
 
 
-@dataclass(slots=True)
+@dataclass
 class SimulationMetrics:
     completed_tasks: int = 0
     task_wait_times: list[float] = field(default_factory=list)
