@@ -11,7 +11,7 @@ from multibot.entities import Resource, Robot, Task
 from multibot.state_manager import StateManager
 
 
-@dataclass(slots=True)
+@dataclass
 class ScenarioBuildResult:
     total_tasks: int
     batch_ids: list[str]

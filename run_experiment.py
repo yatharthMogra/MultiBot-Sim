@@ -132,7 +132,7 @@ def plot_wait_distribution(path: pathlib.Path, state: StateManager, policy: str)
     labels = sorted(waits_by_batch)
     series = [waits_by_batch[label] for label in labels]
     plt.figure(figsize=(8, 4))
-    plt.boxplot(series, labels=labels, showfliers=False)
+    plt.boxplot(series, tick_labels=labels, showfliers=False)
     plt.ylabel("Wait time")
     plt.title(f"Wait-time distribution by batch ({policy.upper()})")
     plt.tight_layout()
